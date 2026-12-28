@@ -1,0 +1,12 @@
+afae1c76d6ee4e93c3d4b107f8e94195ab17282deba7462539fdae75779a83e0  ./.agents/skills/register-field-layout-audit/SKILL.md
+eb7f4ad703d0c22e3ccf571e3774796317f172dbd3ec008d48d885634d6775e2  ./.agents/skills/register-field-layout-audit/references/manifest.md
+27d438e9f386084f29fe8633c6ef523830a29b2cdea76b6514f2114d7e3a427c  ./.agents/skills/register-field-layout-audit/scripts/audit.py
+c08f88cda7a7e6578a14ee088381c9f6147caf66c853e1580abf0263346a8d5b  ./README.md
+5e9b4802834524f738adc32529b53713935cd9f7055c604bf0385f77029aa267  ./evidence/clean.json
+ba9482cd6743ebc3790e2ac009e50054e70564392c42f706e75ea707a8b4eb7f  ./evidence/conflicts.json
+d5e7e7fe706aeaf2d4c83d998c109a12ce37e602845c41368c282749e721afd6  ./evidence/native-tests.txt
+9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf  ./evidence/runtime.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/skill-validator.txt
+135741532df5405d6dad569945b4708955886d12f31eef8101563e05040fac61  ./examples/clean.json
+738cde4311a8a24c866a98a76e2de2cd22e5ffd13b1fbb543f695cf76a918bd3  ./examples/conflicts.json
+cc672c1fd252a9972e7c252966f0e684a2e7955c51b534b59e430d3752d0d6d7  ./tests/test_cli.py

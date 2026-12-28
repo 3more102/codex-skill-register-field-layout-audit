@@ -1,0 +1,31 @@
+test_bad_access (test_cli.TestCLI.test_bad_access) ... ok
+test_bad_integer_type (test_cli.TestCLI.test_bad_integer_type) ... ok
+test_bad_schema (test_cli.TestCLI.test_bad_schema) ... ok
+test_boundaries (test_cli.TestCLI.test_boundaries) ... ok
+test_clean (test_cli.TestCLI.test_clean) ... ok
+test_conflicts (test_cli.TestCLI.test_conflicts) ... ok
+test_duplicate_keys (test_cli.TestCLI.test_duplicate_keys) ... ok
+test_duplicate_names (test_cli.TestCLI.test_duplicate_names) ... ok
+test_field_limit (test_cli.TestCLI.test_field_limit) ... ok
+test_gap_report (test_cli.TestCLI.test_gap_report) ... ok
+test_nonfinite_and_float (test_cli.TestCLI.test_nonfinite_and_float) ... ok
+test_out_of_range_field (test_cli.TestCLI.test_out_of_range_field) ... ok
+test_overlap_adjacent (test_cli.TestCLI.test_overlap_adjacent) ... ok
+test_require_coverage (test_cli.TestCLI.test_require_coverage) ... ok
+test_require_known (test_cli.TestCLI.test_require_known) ... ok
+test_reserved (test_cli.TestCLI.test_reserved) ... ok
+test_reserved_mismatch (test_cli.TestCLI.test_reserved_mismatch) ... ok
+test_reserved_out_of_range (test_cli.TestCLI.test_reserved_out_of_range) ... ok
+test_reset_mismatch (test_cli.TestCLI.test_reset_mismatch) ... ok
+test_reset_offsets (test_cli.TestCLI.test_reset_offsets) ... ok
+test_reset_widths (test_cli.TestCLI.test_reset_widths) ... ok
+test_seeded_bit_oracle (test_cli.TestCLI.test_seeded_bit_oracle) ... ok
+test_size (test_cli.TestCLI.test_size) ... ok
+test_symlink_fifo_directory (test_cli.TestCLI.test_symlink_fifo_directory) ... ok
+test_unknown_keys (test_cli.TestCLI.test_unknown_keys) ... ok
+test_unknowns (test_cli.TestCLI.test_unknowns) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 2.188s
+
+OK

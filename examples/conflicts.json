@@ -1,0 +1,1 @@
+{"schema_version":1,"registers":[{"name":"CONTROL","width":8,"reset":"0x21","reserved_mask":"0x80","require_full_coverage":true,"require_known_reset":true,"fields":[{"name":"enable","lsb":0,"width":2,"access":"rw","reset":3},{"name":"mode","lsb":1,"width":4,"access":"ro","reset":null},{"name":"reserved","lsb":6,"width":2,"access":"reserved","reset":0}]}]}

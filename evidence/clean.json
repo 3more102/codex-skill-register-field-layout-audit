@@ -1,0 +1,1 @@
+{"finding_count": 0, "register_count": 1, "registers": [{"covered_mask": "0xff", "declared_reserved_mask": "0xc0", "field_resets_unknown": [], "fields": 3, "findings": [], "gaps": [], "register": "CONTROL", "reserved_mask_status": "match", "reset_fields_compared": 3, "reset_register_known": true, "uncovered_mask": "0x0", "width": 8}], "status": "pass"}

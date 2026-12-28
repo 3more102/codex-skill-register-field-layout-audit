@@ -1,0 +1,7 @@
+# Version 1 manifest
+
+Root exactly schema_version (integer 1), registers (nonempty list, 1–64). Each register has name, width (1–256 bits), reset, reserved_mask, fields (up to 64), and optional booleans require_full_coverage and require_known_reset (default false). Total fields <=512. Fields have exactly name, lsb (0–256), width (1–256), access (ro/rw/wo/w1c/w1s/rc/reserved), reset (unshifted). Names are unique within their scope, strict ASCII 1–80 characters, letters/digits then letters/digits/_.:-. Reset/mask values are null, nonnegative integers less than 2^264 or 0x-prefixed hex strings <=64 digits. Values beyond the actual field/register width are flagged.
+
+Out-of-domain fields are excluded from coverage and reset comparisons. All overlapping fields violate the contract. A declared reserved mask must equal the union of in-range reserved fields. Unknown masks are not checked. Unknown resets appear in output and only fail when the strict known-reset policy is enabled. Inclusive source ranges must be normalized by a reviewer. Gaps are half-open ranges; uncovered bits fail only if full coverage is required. No requirement for reserved reset zero; an explicit reset is compared to declared register bits.
+
+UTF-8 JSON maximum 1 MiB, regular file only. Duplicate keys, floats, nonfinite values, malformed shapes, unsupported access, symlinks and special files rejected. Not a filesystem sandbox; identifiers and declared comparison bits are echoed. No actual hardware/permission/reset/RTL proof.
